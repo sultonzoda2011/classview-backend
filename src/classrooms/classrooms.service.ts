@@ -1,9 +1,9 @@
 import { BadRequestException, ForbiddenException, Injectable, NotFoundException } from '@nestjs/common'
-import { AuthUser } from '../common/decorators'
-import { Role } from '../generated/prisma/client'
-import { PrismaService } from '../prisma/prisma.service'
-import { StreamsService } from '../streams/streams.service'
-import { CreateClassRoomDto, UpdateClassRoomDto } from './dto'
+import { AuthUser } from '../common/decorators.js'
+import { Role } from '../generated/prisma/client.js'
+import { PrismaService } from '../prisma/prisma.service.js'
+import { StreamsService } from '../streams/streams.service.js'
+import { CreateClassRoomDto, UpdateClassRoomDto } from './dto.js'
 
 const select = { id: true, name: true, centerId: true, cameraUrl: true } as const
 

@@ -1,6 +1,6 @@
 import { PartialType } from '@nestjs/swagger'
 import { IsBoolean, IsEmail, IsIn, IsInt, IsNotEmpty, IsOptional, IsString, Matches, MaxLength, Min } from 'class-validator'
-import { NormalizeEmail, NormalizePhone, NormalizeTime, PHONE_REGEX, TIME_REGEX, TrimString } from '../common/transforms'
+import { NormalizeEmail, NormalizePhone, NormalizeTime, PHONE_REGEX, TIME_REGEX, TrimString } from '../common/transforms.js'
 
 export class CreateUserDto {
   @TrimString() @IsString() @IsNotEmpty({ message: 'ФИО обязательно' }) @MaxLength(200)

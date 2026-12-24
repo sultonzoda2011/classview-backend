@@ -1,7 +1,7 @@
 import { strict as assert } from 'node:assert'
 import { test } from 'node:test'
 import type { ConfigService } from '@nestjs/config'
-import { MailService } from './mail.service'
+import { MailService } from './mail.service.js'
 
 function config(values: Record<string, string | undefined>): ConfigService {
   return {

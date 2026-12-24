@@ -9,11 +9,11 @@ import {
 import { ConfigService } from '@nestjs/config'
 import * as bcrypt from 'bcrypt'
 import { randomInt } from 'node:crypto'
-import { AuthUser } from '../common/decorators'
-import { Prisma, Role } from '../generated/prisma/client'
-import { MailService } from '../mail/mail.service'
-import { PrismaService } from '../prisma/prisma.service'
-import { CreateEmployeeDto, CreateUserDto, UpdateUserDto } from './dto'
+import { AuthUser } from '../common/decorators.js'
+import { Prisma, Role } from '../generated/prisma/client.js'
+import { MailService } from '../mail/mail.service.js'
+import { PrismaService } from '../prisma/prisma.service.js'
+import { CreateEmployeeDto, CreateUserDto, UpdateUserDto } from './dto.js'
 
 const select = {
 	id: true,

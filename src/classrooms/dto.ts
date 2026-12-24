@@ -1,6 +1,6 @@
 import { PartialType } from '@nestjs/swagger'
 import { IsInt, IsNotEmpty, IsString, Matches, MaxLength, Min } from 'class-validator'
-import { TrimString } from '../common/transforms'
+import { TrimString } from '../common/transforms.js'
 
 export class CreateClassRoomDto {
   @TrimString() @IsString() @IsNotEmpty({ message: 'Название обязательно' }) @MaxLength(200)

@@ -5,10 +5,10 @@ import { createHmac, timingSafeEqual } from 'node:crypto'
 import { existsSync, mkdirSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { isWithinWindow, secondsNow, toMinutes } from '../common/access-window'
-import { AuthUser } from '../common/decorators'
-import { Role } from '../generated/prisma/client'
-import { PrismaService } from '../prisma/prisma.service'
+import { isWithinWindow, secondsNow, toMinutes } from '../common/access-window.js'
+import { AuthUser } from '../common/decorators.js'
+import { Role } from '../generated/prisma/client.js'
+import { PrismaService } from '../prisma/prisma.service.js'
 
 interface Running {
   proc: ChildProcess

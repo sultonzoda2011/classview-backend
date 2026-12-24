@@ -2,7 +2,7 @@ import { strict as assert } from 'node:assert'
 import { test } from 'node:test'
 import { ExecutionContext, ForbiddenException } from '@nestjs/common'
 import { Reflector } from '@nestjs/core'
-import { MustChangePasswordGuard } from './guards'
+import { MustChangePasswordGuard } from './guards.js'
 
 function context(user: unknown): ExecutionContext {
   return {

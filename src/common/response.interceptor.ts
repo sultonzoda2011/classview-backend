@@ -1,7 +1,7 @@
 import { CallHandler, ExecutionContext, Injectable, NestInterceptor, StreamableFile } from '@nestjs/common'
 import { Response } from 'express'
 import { map, Observable } from 'rxjs'
-import { Result } from './result'
+import { Result } from './result.js'
 
 /** Приводит все успешные ответы к формату фронта: { statusCode, data, message }. */
 @Injectable()

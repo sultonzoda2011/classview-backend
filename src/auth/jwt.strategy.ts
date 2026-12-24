@@ -2,8 +2,8 @@ import { Injectable, UnauthorizedException } from '@nestjs/common'
 import { ConfigService } from '@nestjs/config'
 import { PassportStrategy } from '@nestjs/passport'
 import { ExtractJwt, Strategy } from 'passport-jwt'
-import { AuthUser } from '../common/decorators'
-import { PrismaService } from '../prisma/prisma.service'
+import { AuthUser } from '../common/decorators.js'
+import { PrismaService } from '../prisma/prisma.service.js'
 
 interface JwtPayload {
   nameid?: string

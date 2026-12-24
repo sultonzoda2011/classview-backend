@@ -1,8 +1,8 @@
 import { CanActivate, ExecutionContext, ForbiddenException, Injectable } from '@nestjs/common'
 import { Reflector } from '@nestjs/core'
 import { AuthGuard } from '@nestjs/passport'
-import { ALLOW_MUST_CHANGE_PASSWORD_KEY, AuthUser, IS_PUBLIC_KEY, ROLES_KEY } from '../common/decorators'
-import { Role } from '../generated/prisma/client'
+import { ALLOW_MUST_CHANGE_PASSWORD_KEY, AuthUser, IS_PUBLIC_KEY, ROLES_KEY } from '../common/decorators.js'
+import { Role } from '../generated/prisma/client.js'
 
 @Injectable()
 export class JwtAuthGuard extends AuthGuard('jwt') {

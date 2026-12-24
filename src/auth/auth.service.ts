@@ -3,11 +3,11 @@ import { ConfigService } from '@nestjs/config'
 import { JwtService } from '@nestjs/jwt'
 import * as bcrypt from 'bcrypt'
 import { createHmac, randomInt, timingSafeEqual } from 'node:crypto'
-import { Result } from '../common/result'
-import { Account, Prisma } from '../generated/prisma/client'
-import { MailService } from '../mail/mail.service'
-import { PrismaService } from '../prisma/prisma.service'
-import { ChangePasswordDto, LoginDto, ResetPasswordDto, SendOtpDto, VerifyOtpDto } from './dto'
+import { Result } from '../common/result.js'
+import { Account, Prisma } from '../generated/prisma/client.js'
+import { MailService } from '../mail/mail.service.js'
+import { PrismaService } from '../prisma/prisma.service.js'
+import { ChangePasswordDto, LoginDto, ResetPasswordDto, SendOtpDto, VerifyOtpDto } from './dto.js'
 
 const OTP_TTL_MS = 5 * 60 * 1000
 const OTP_RESEND_MS = 60 * 1000

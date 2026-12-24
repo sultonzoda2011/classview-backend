@@ -11,11 +11,11 @@ import {
 	Query
 } from '@nestjs/common'
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger'
-import { AuthUser, CurrentUser, Roles } from '../common/decorators'
-import { Result } from '../common/result'
-import { Role } from '../generated/prisma/client'
-import { CreateEmployeeDto, CreateUserDto, UpdateUserDto } from './dto'
-import { UsersService } from './users.service'
+import { AuthUser, CurrentUser, Roles } from '../common/decorators.js'
+import { Result } from '../common/result.js'
+import { Role } from '../generated/prisma/client.js'
+import { CreateEmployeeDto, CreateUserDto, UpdateUserDto } from './dto.js'
+import { UsersService } from './users.service.js'
 
 // mailSent — отдельное поле в data, а не зашито в message:
 // фронт сам решает, как это показать на любом языке.

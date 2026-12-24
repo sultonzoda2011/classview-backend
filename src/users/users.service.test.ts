@@ -1,10 +1,10 @@
 import { strict as assert } from 'node:assert'
 import { test } from 'node:test'
 import { ServiceUnavailableException } from '@nestjs/common'
-import { Role } from '../generated/prisma/client'
-import { MailService } from '../mail/mail.service'
-import { PrismaService } from '../prisma/prisma.service'
-import { UsersService } from './users.service'
+import { Role } from '../generated/prisma/client.js'
+import { MailService } from '../mail/mail.service.js'
+import { PrismaService } from '../prisma/prisma.service.js'
+import { UsersService } from './users.service.js'
 
 test('removes a newly created parent account if credential email was not delivered', async () => {
   const created = {

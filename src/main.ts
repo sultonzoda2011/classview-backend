@@ -4,8 +4,8 @@ import { NestFactory } from '@nestjs/core'
 import { NestExpressApplication } from '@nestjs/platform-express'
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger'
 import helmet from 'helmet'
-import { AppModule } from './app.module'
-import { AllExceptionsFilter } from './common/all-exceptions.filter'
+import { AppModule } from './app.module.js'
+import { AllExceptionsFilter } from './common/all-exceptions.filter.js'
 
 async function bootstrap() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule)

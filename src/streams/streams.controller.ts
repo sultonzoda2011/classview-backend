@@ -3,9 +3,9 @@ import { ApiBearerAuth, ApiTags } from '@nestjs/swagger'
 import { Response } from 'express'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { AuthUser, CurrentUser, Public, Roles } from '../common/decorators'
-import { Role } from '../generated/prisma/client'
-import { STREAM_FILE_REGEX, StreamsService } from './streams.service'
+import { AuthUser, CurrentUser, Public, Roles } from '../common/decorators.js'
+import { Role } from '../generated/prisma/client.js'
+import { STREAM_FILE_REGEX, StreamsService } from './streams.service.js'
 
 @ApiTags('Streams')
 @Controller('Streams')

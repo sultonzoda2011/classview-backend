@@ -2,7 +2,7 @@ import { strict as assert } from 'node:assert'
 import { test } from 'node:test'
 import { plainToInstance } from 'class-transformer'
 import { validate } from 'class-validator'
-import { VerifyOtpDto } from './dto'
+import { VerifyOtpDto } from './dto.js'
 
 test('OTP DTO accepts exactly six digits', async () => {
   const dto = plainToInstance(VerifyOtpDto, { email: ' Test@Example.com ', otpCode: '123456' })

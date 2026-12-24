@@ -1,6 +1,6 @@
 import { Transform } from 'class-transformer'
 import { IsEmail, IsNotEmpty, IsString, Length, Matches, MaxLength, MinLength } from 'class-validator'
-import { NormalizeEmail, TrimString } from '../common/transforms'
+import { NormalizeEmail, TrimString } from '../common/transforms.js'
 
 export class LoginDto {
   /** email, телефон или username */

@@ -1,6 +1,6 @@
 import { strict as assert } from 'node:assert'
 import { test } from 'node:test'
-import { isWithinWindow, secondsNow, toMinutes } from './access-window'
+import { isWithinWindow, secondsNow, toMinutes } from './access-window.js'
 
 const at = (iso: string) => new Date(iso)
 

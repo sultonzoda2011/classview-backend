@@ -1,10 +1,10 @@
 import { Body, Controller, Delete, Get, HttpCode, Param, ParseIntPipe, Post, Put } from '@nestjs/common'
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger'
-import { AuthUser, CurrentUser, Roles } from '../common/decorators'
-import { Result } from '../common/result'
-import { Role } from '../generated/prisma/client'
-import { ClassRoomsService } from './classrooms.service'
-import { CreateClassRoomDto, UpdateClassRoomDto } from './dto'
+import { AuthUser, CurrentUser, Roles } from '../common/decorators.js'
+import { Result } from '../common/result.js'
+import { Role } from '../generated/prisma/client.js'
+import { ClassRoomsService } from './classrooms.service.js'
+import { CreateClassRoomDto, UpdateClassRoomDto } from './dto.js'
 
 @ApiTags('ClassRooms')
 @ApiBearerAuth()

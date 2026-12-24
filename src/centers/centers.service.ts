@@ -1,8 +1,8 @@
 import { ForbiddenException, Injectable, NotFoundException } from '@nestjs/common'
-import { AuthUser } from '../common/decorators'
-import { Role } from '../generated/prisma/client'
-import { PrismaService } from '../prisma/prisma.service'
-import { CreateCenterDto, UpdateCenterDto } from './dto'
+import { AuthUser } from '../common/decorators.js'
+import { Role } from '../generated/prisma/client.js'
+import { PrismaService } from '../prisma/prisma.service.js'
+import { CreateCenterDto, UpdateCenterDto } from './dto.js'
 
 const select = { id: true, name: true, address: true } as const
 
